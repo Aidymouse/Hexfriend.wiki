@@ -49,6 +49,7 @@ Because of it's size, the rectangule stretches to 100% width on the pointy-toppe
 **Symbol Colour:** Typically, hex symbols are created in **white** and get tinted a colour in the Tileset editor. Because of how the code works, symbols are colored with a tint.
 
 When done correctly, the tint matches the symbols colour.
+
 ![A hex tile with a white symbol tinted green. It's smiling.](https://github.com/user-attachments/assets/c237cc7e-ef59-40a9-b218-cb5adbe2e516)
 
 If the symbol is coloured itself, a white tint equals a coloured symbol. This can be quite confusing, so I don't encourage it, but if you want symbols with more than a handful of colours, you may need to leave the symbol colour as white.
@@ -56,4 +57,5 @@ If the symbol is coloured itself, a white tint equals a coloured symbol. This ca
 
 Tint is additive to the color of the symbol, which means it's basically mixed with the symbol. If you upload a symbol of a colour that isn't white, the color will mix with it. The default tiles play with shades of grey to create an effect.
 
+![A hex tile with a white symbol tinted green. It's smiling.](https://raw.githubusercontent.com/Aidymouse/Hexfriend/refs/heads/master/wiki/tileset-how-to/grey-tilesets.png)
 
