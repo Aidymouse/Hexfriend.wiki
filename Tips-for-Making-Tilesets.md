@@ -41,10 +41,10 @@ The following examples both have the symbol size set to 100%.
 ![A tile with a square symbol. It's the same size on both orientations of hex.](https://raw.githubusercontent.com/Aidymouse/Hexfriend/refs/heads/master/wiki/tileset-how-to/square-symbol.png)
 
 ![A tile with a rectangular symbol, taller than it is wide.](https://raw.githubusercontent.com/Aidymouse/Hexfriend/refs/heads/master/wiki/tileset-how-to/rect-symbol.png)
-Because of it's size, the rectangule stretches to 100% width on the pointy-topped hex, but because it maintains aspect ratio, it extends off the top! This can lead to some ugly maps.
+
+Because of it's size, the rectangle stretches to 100% width on the pointy-topped hex, but because it maintains aspect ratio, it extends off the top! This can lead to some ugly maps.
+
 ![image](https://github.com/user-attachments/assets/bbff6c8b-bb4a-48f3-bf85-e4c6163f73d5)
-
-
 
 **Symbol Colour:** Typically, hex symbols are created in **white** and get tinted a colour in the Tileset editor. Because of how the code works, symbols are colored with a tint.
 
