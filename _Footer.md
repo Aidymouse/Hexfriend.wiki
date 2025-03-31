@@ -1,0 +1,1 @@
+Still got questions? Feel free to open an issue or come ask on the [Hexfriend discord](https://discord.com/invite/Jvws27VmWR).
