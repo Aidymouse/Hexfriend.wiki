@@ -34,11 +34,26 @@ A tile in Hexfriend consists of
 ## Symbols
 A symbol is the picture on a hexagon.
 
-**Symbol Size:** The size of a symbol is represented as a proportion of the hexes width (for flat-topped hexes) or height (for pointy-topped hexes). For this reason, square images work best, as a pointy-topped hex of the same dimensions as a flat-topped hex (that is, rotated 90 degrees) will have a width equal to the height of the flat-topped hex. I find about 100px by 100px is good (because hexes are pretty small anyway), but 
+**Symbol Size:** The size of a symbol is represented as a proportion of the hexes width (for flat-topped hexes) or height (for pointy-topped hexes). For this reason, square images work best, as a pointy-topped hex of the same dimensions as a flat-topped hex (that is, rotated 90 degrees) will have a width equal to the height of the flat-topped hex. I find about 100px by 100px is good (because hexes are pretty small anyway), but larger hexes will display better close up.
+
+The following examples both have the symbol size set to 100%.
+
+![A tile with a square symbol. It's the same size on both orientations of hex.](https://raw.githubusercontent.com/Aidymouse/Hexfriend/refs/heads/master/wiki/tileset-how-to/square-symbol.png)
+
+![A tile with a rectangular symbol, taller than it is wide.](https://raw.githubusercontent.com/Aidymouse/Hexfriend/refs/heads/master/wiki/tileset-how-to/rect-symbol.png)
+Because of it's size, the rectangule stretches to 100% width on the pointy-topped hex, but because it maintains aspect ratio, it extends off the top! This can lead to some ugly maps.
+![image](https://github.com/user-attachments/assets/bbff6c8b-bb4a-48f3-bf85-e4c6163f73d5)
 
 
-**Symbol Colour:** Typically, hex symbols are created in **white** and get tinted a colour in the Tileset editor.
 
-Because of how the code works, symbols are colored with a tint. Tint is additive to the color of the symbol, which means it's basically mixed with the symbol. If yo
+**Symbol Colour:** Typically, hex symbols are created in **white** and get tinted a colour in the Tileset editor. Because of how the code works, symbols are colored with a tint.
+
+When done correctly, the tint matches the symbols colour.
+![A hex tile with a white symbol tinted green. It's smiling.](https://github.com/user-attachments/assets/c237cc7e-ef59-40a9-b218-cb5adbe2e516)
+
+If the symbol is coloured itself, a white tint equals a coloured symbol. This can be quite confusing, so I don't encourage it, but if you want symbols with more than a handful of colours, you may need to leave the symbol colour as white.
+![A hex tile with a symbol that is red, which means it's tint is white. So the ball shows white and the symbol is red. Confusing! As such, the face is frowning.](https://github.com/user-attachments/assets/df91e9e0-314a-49ec-b7bc-3aca3b083917)
+
+Tint is additive to the color of the symbol, which means it's basically mixed with the symbol. If you upload a symbol of a colour that isn't white, the color will mix with it. The default tiles play with shades of grey to create an effect.
 
 
