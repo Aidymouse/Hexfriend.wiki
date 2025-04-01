@@ -28,7 +28,7 @@ A tile in Hexfriend consists of
 12. Delete Tile Button: Deletes the current tile.
 13. Background Colour: Changes the colour of the background.
 14. Upload Symbol Button: Lets you upload (or replace) the current symbol.
-15. Symbol Colour: Changes the tint of the symbol. See [Symbol Colour](#symbol-color) below for an explanation.
+15. Symbol Colour: Changes the tint of the symbol. See [Symbol Colour](#symbol-colour) below for an explanation.
 16. Symbol Scale: The symbols size is a percentage of the hexes height (if flat-topped) or width (if pointy-topped). See [Symbol Size](#symbol-size) below for an explanation.
 
 ## Symbols
