@@ -1,4 +1,4 @@
-= Making Icon Sets
+# Making Icon Sets
 
 <img width="296" height="530" alt="image" src="https://github.com/user-attachments/assets/96876b54-e70f-491a-8900-b0ed2c0dcf36" />
 
