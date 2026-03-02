@@ -21,7 +21,7 @@ A tile in Hexfriend consists of
 5. Import: Imports a Hexfriend tileset (.hfts) into the builder so you can edit it.
 6. Export: Exports the tileset in the builder to a .hfts file that can be used in Hexfriend.
 7. New Tile Button: Adds a new tile to the builder. You can also drag tiles around to re-order them.
-8. Tile Preview: A preview of the tile. [Unlike the default hex](https://github.com/Aidymouse/Hexfriend/wiki/Hexfriend-Quirks#the-default-hex-is-not-a-true-hexagon), it is a true hexagon sitting in a 300px by 300px square.
+8. Tile Preview: A preview of the tile. It is a true hexagon sitting in a 300px by 300px square.
 9. Tile Name: The name of this tile
 10. Rotate Orientation Button: Rotates the hex in the tile preview to a pointy-topped hex (or back to a flat-topped hex).
 11. Duplicate Tile Button: Creates a new hex with the same colors and symbol.
